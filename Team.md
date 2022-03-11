@@ -1,4 +1,4 @@
-# our team is
+# our team is:
 * Danya Abu Shamseih
 * Alaa Muhessin
 * Aya Jobeh
