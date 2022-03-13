@@ -1,1 +1,0 @@
-|Share to external<br> administrations| |When entering a homeless there is an option to change his information to a word or pdf file , and share the file by email or WhatsApp.|   |Staff.|  |user needs to log in, and also the homeless  needs to be registered in the system.|
