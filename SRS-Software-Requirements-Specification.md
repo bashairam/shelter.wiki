@@ -1,6 +1,6 @@
 | Functional Requirements:  |
 | :---         |
-|Login to the site through a username and password|
+|Login to the site <br />through a username and password|
 |The system supports the Hebrew language|
 |The system uses Firebase as a Data Base|
 |The system is available 24/7|
