@@ -10,6 +10,6 @@
 
 | Unfunctional Requirements: |
 | :---         |
-|2.	The site must have 3 Levels of permissions:<br/>a.	Public users allowed to view only general data<br/>b.	Mentors are allowed to view limited data<br/>c.	Manager, social worker, and coordinator are allowed to view all the data|
+|The site must have 3 Levels of permissions:<br/>a.	Public users allowed to view only general data<br/>b.	Mentors are allowed to view limited data<br/>c.	Manager, social worker, and coordinator are allowed to view all the data|
 |Entry will be possible within 4 seconds|
 |The system should support 100 users| 
