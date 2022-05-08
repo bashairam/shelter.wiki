@@ -1,8 +1,8 @@
 | Test ID | Test Description | Pre Condition | Test Steps | Test Data | Expected Results | Actual Results | Pass/Fail
 | :---         | :---         | :---         |  :---         |  :---         |  :---         | :---         | :---         |
 | 1 | Check the ID number when passing alphanumeric data. | Staff | 1. Enter alphanumeric data in ID field 2. Click on Add button | 1. dada5$7567#7 |  It should show the validation message. | - | Fail|
-| 1 | Check the ID number when passing alphanumeric data. | Staff | 1. Enter alphanumeric data in ID field 2. Click on Add button | 1. dada5$7567#7 |  It should show the validation message. | - | Fail| 
-| 1 | Check the ID number when passing alphanumeric data. | Staff | 1. Enter alphanumeric data in ID field 2. Click on Add button | 1. dada5$7567#7 |  It should show the validation message. | - | Fail| 
-| 1 | Check the ID number when passing alphanumeric data. | Staff | 1. Enter alphanumeric data in ID field 2. Click on Add button | 1. dada5$7567#7 |  It should show the validation message. | - | Fail| 
-| 1 | Check the ID number when passing alphanumeric data. | Staff | 1. Enter alphanumeric data in ID field 2. Click on Add button | 1. dada5$7567#7 |  It should show the validation message. | - | Fail| 
-| 1 | Check the ID number when passing alphanumeric data. | Staff | 1. Enter alphanumeric data in ID field 2. Click on Add button | 1. dada5$7567#7 |  It should show the validation message. | - | Fail| 
+| 2 | Check the ID number when passing alphanumeric data. | Staff | 1. Enter alphanumeric data in ID field 2. Click on Add button | 1. dada5$7567#7 |  It should show the validation message. | - | Fail| 
+| 3 | Check the ID number when passing alphanumeric data. | Staff | 1. Enter alphanumeric data in ID field 2. Click on Add button | 1. dada5$7567#7 |  It should show the validation message. | - | Fail| 
+| 4 | Check the ID number when passing alphanumeric data. | Staff | 1. Enter alphanumeric data in ID field 2. Click on Add button | 1. dada5$7567#7 |  It should show the validation message. | - | Fail| 
+| 5 | Check the ID number when passing alphanumeric data. | Staff | 1. Enter alphanumeric data in ID field 2. Click on Add button | 1. dada5$7567#7 |  It should show the validation message. | - | Fail| 
+| 6 | Check the ID number when passing alphanumeric data. | Staff | 1. Enter alphanumeric data in ID field 2. Click on Add button | 1. dada5$7567#7 |  It should show the validation message. | - | Fail| 
