@@ -1,4 +1,4 @@
-**Notice :** Not all the tests that have actual results shown in the template are merged in the code section, the code will be updated by next week.
+**Notice :** Not all the tests that have actual results shown in the template are merged in the code section, the code will be merged by next week.
 
 | Test ID | Test Description | Pre Condition | Test Steps | Test Data | Expected Results | Actual Results | Pass/Fail
 | :---         | :---         | :---         |  :---         |  :---         |  :---         | :---         | :---         |
