@@ -11,6 +11,9 @@
 | 7 | Phone number validation when Updating user information| The user has an account | 1.Login. <br/>2.Click personal area. <br/>3.choose Update user information. <br/>4.Edit phone number<br/>5.Click ok button. |   phone number :2&43aa.|  Updating must be unsuccessful. ||| 
 | 8 | Check response on Updating user information without filling required fields. | The user has an account| 1.Login. <br/>2.Click personal area. 3.choose Update user information. <br/>4.delete First Name.<br/>5.Click save button.| First Name :  empty |  Updating must be  unsuccessful <br/>A mandatory symbol (*) on mandatory fields must be shown.| || 
 | 9 | Check response on Updating user information with invalid input.| The user has an account | 1.Login. <br/>2.Click personal area. 3.choose Update user information. <br/>4.Edit Last Name.<br/>5.Click save button. | Last Name :233 |  Updating must be  unsuccessful. | || 
-| 10 | Test Description | Pre Condition | Test Steps | Test Data | Expected Results | Actual Results | Pass/Fail|
-| 11 | Test Description | Pre Condition | Test Steps | Test Data | Expected Results | Actual Results | Pass/Fail|
-| 12 |Test Description | Pre Condition | Test Steps | Test Data | Expected Results | Actual Results | Pass/Fail| 
+| 10 | Check response on searching for homeless name | The user has an account and has a permmision | 1.Login. <br/>2.Click Search. <br/>3. Enter the name of the homeless. <br/>4. Click search button. | User name : gil
+Password: fgtd98 | View the list of  all the homeless that has the same entered name | Actual Results | Pass/Fail|
+| 11 | Check response on searching for homeless information by category| The user has an account and has a permmision | 1.Login. <br/>2.Click Search. <br/>3. Choose the category.<br/>4. Enter the name according to choosen category. <br/>5. Click search button. | User name : gil
+Password: fgtd98 | View the list of all the homeless that have the same attribute. | Actual Results | Pass/Fail|
+| 12 | Edit the homeless profile. | The user has an account and has a permmision. | 1. Login. <br/>2.Click Search. <br/>3. Enter the name of the homeless. <br/>4. Click the search button. <br/>5. choose the name of the homeless from the list.  <br/>6. Click on the edit button. <br/>7. Edit the information. <br/>8. Click on the save button.| User name : gil
+Password: fgtd98 | Expected Results | Actual Results | Pass/Fail| 
